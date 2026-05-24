@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "exportedAt": "2026-05-24T23:52:58.827Z",
+  "source": {
+    "owner": "mohamedHamadaboy",
+    "repo": "vidly-react",
+    "path": "src",
+    "branch": "test"
+  },
+  "pushMethod": "pr",
+  "prBaseBranch": "test",
+  "mappings": {
+    "version": 2,
+    "mappings": {
+      "mapping-VariableID_101_110-src_config_json-apiEndpoint": {
+        "id": "mapping-VariableID_101_110-src_config_json-apiEndpoint",
+        "figmaVariableId": "VariableID:101:110",
+        "figmaVariableName": "apiEndpoint",
+        "figmaCollectionId": "VariableCollectionId:101:109",
+        "figmaCollectionName": "TN · config",
+        "figmaVariableType": "STRING",
+        "tokenFile": "src/config.json",
+        "tokenPath": "apiEndpoint",
+        "kind": "primitive",
+        "status": "complete",
+        "mappedAt": "2026-05-24T23:45:21.262Z",
+        "autoMapped": true,
+        "confidence": 1,
+        "provenance": "primitive-direct"
+      }
+    },
+    "unmapped": [],
+    "history": []
+  },
+  "coverage": {
+    "variablesTotal": 1,
+    "mappedVariables": 1,
+    "unmappedVariables": 0,
+    "byCollection": [
+      {
+        "collectionId": "VariableCollectionId:101:109",
+        "collectionName": "TN · config",
+        "variablesTotal": 1,
+        "mappedVariables": 1,
+        "unmappedVariables": 0
+      }
+    ]
+  }
+}
